@@ -5,5 +5,5 @@
 Concepteur Developpeur Informatique en Java EE.
 
 ```
-public string hello;
+public String hello;
 ```
