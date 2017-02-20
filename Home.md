@@ -12,3 +12,4 @@ Welcome to the culture-developpeur wiki!
 * [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Page-wiki-Cyrille)
 * [LAMBRONI Paola] (https://github.com/DTAFormation/culture-developpeur/wiki/Paola)
 * [Pierre-Luc BLAY](https://github.com/DTAFormation/culture-developpeur/wiki/Pierre-Luc)
+* [Lionel COLLIDOR](https://github.com/DTAFormation/culture-developpeur/wiki/Lionel)
