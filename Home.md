@@ -7,6 +7,6 @@ Welcome to the culture-developpeur wiki!
 * [Valentin Giboulot](https://github.com/DTAFormation/culture-developpeur/wiki/Page-Valentin)
 * [Tanguy Gigarel](https://github.com/DTAFormation/culture-developpeur/wiki/Tanguy-GIGAREL/)
 * [GUENVER Loïc](https://github.com/DTAFormation/culture-developpeur/wiki/GUENVER)
-* [David Le Hardy](https://github.com/DavidLHY?tab=repositories)
+* [David Le Hardy](https://github.com/DTAFormation/culture-developpeur/wiki/DavidLHY)
 * [MARZIN Julien](https://github.com/DTAFormation/culture-developpeur/wiki/julien-marzin)
-* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Wiki-Cyrille)
+* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Page-wiki-Cyrille)
