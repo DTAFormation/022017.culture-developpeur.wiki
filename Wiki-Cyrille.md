@@ -3,6 +3,8 @@
 
 Si vous n'êtes pas un renard, passez votre chemin !
 
+## Code pour renards
+
 ```java
 public class Foxes{
   public static void HelloFoxes(){
