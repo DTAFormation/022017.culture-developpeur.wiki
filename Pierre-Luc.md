@@ -6,6 +6,7 @@ Titulaire d'un DUT, License et Master 2 informatique et passionné de jeux-vidé
 
 ## Code Java :
 ``` java
+ //utilisation hautement déconseillée
  public static void main(String[]a){
   main(a);
  }
