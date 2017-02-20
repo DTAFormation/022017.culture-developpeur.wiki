@@ -5,3 +5,4 @@ Welcome to the culture-developpeur wiki!
 * [Tanguy Gigarel](https://github.com/tanguygiga)
 * [David Le Hardy](https://github.com/DavidLHY?tab=repositories)
 * [Christopher](https://github.com/DTAFormation/culture-developpeur/wiki/Christopher)
+* [Valentin Giboulot](https://github.com/DTAFormation/culture-developpeur/wiki/Page-Valentin)
