@@ -4,6 +4,6 @@
 
 Concepteur Developpeur Informatique en Java EE.
 
-``java
+```java
 public String hello;
-``
+```
