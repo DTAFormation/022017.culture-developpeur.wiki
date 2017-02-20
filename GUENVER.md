@@ -5,7 +5,7 @@
 Notre relation est pas assez avancée pour que tu aies accès à ces informations
 ```java
 
-Public static void helloWorld{
+public static void helloWorld{
     System.out.println("How do you do fellow kids ?");
 }
 ```
