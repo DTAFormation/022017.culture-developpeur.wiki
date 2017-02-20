@@ -7,7 +7,7 @@ Sortant d'un master math-ingénierie, il continue avec une thèse dans le dével
 Pour obtenir une double compétence, il a décidé de suivre une formation de développeur en JAVA EE avec DTA ingénierie.
 
 ```Java 
-    int neant=0;
+    boolean neant=true;
     while(neant)
     {
        system.out.println("...");
