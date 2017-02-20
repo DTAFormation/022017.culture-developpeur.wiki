@@ -9,5 +9,6 @@ public class Foxes{
     while (true)
       System.out.println("Hello Foxes !");
   }
+  // Là je peux écrire ce que je veux, ça ne marchera pas
 }
 ```
