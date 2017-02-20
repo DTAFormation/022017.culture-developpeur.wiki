@@ -10,3 +10,12 @@ Jeune diplômé en informatique, passionné par le développement depuis son plu
 
 Préférence pour le Langage JAVA pour son côté multi plateforme mais à de multiple compétences en terme de développement.
 
+```php
+function fun() {
+    $t = date("H");
+
+    if ($t < "20") {
+        echo "Have a good day!";
+    }
+} 
+```
