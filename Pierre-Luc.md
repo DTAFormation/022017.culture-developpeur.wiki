@@ -4,7 +4,7 @@
 ## Bio : 
 Ceci est une bio inutile.
 
-
+## Code Java
 ``` java
  public static void main(String[]a){
   main(a);
