@@ -4,7 +4,7 @@
 ## Bio : 
 Titulaire d'un DUT, License et Master 2 informatique et passionné de jeux-vidéos et de toutes sortes d'informations historiques et d'actualité.
 
-## Code Java
+## Code Java :
 ``` java
  public static void main(String[]a){
   main(a);
