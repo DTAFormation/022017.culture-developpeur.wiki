@@ -2,6 +2,9 @@
 
 ![wisp](http://i.imgur.com/uXUBorT.png)
 
+##Bio 
+Quand l’appétit va tout va.
+
 ```java
 public static void main(args[] String){
 
