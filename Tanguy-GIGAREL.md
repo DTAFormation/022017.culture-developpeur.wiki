@@ -3,7 +3,7 @@
 
 Ingénieur de l'ESA d'Angers en reconversion depuis le conseil en gestion vers le développement Java EE
 
-'private static void rangeCheck(int arrayLen, int fromIndex, int toIndex {
+' private static void rangeCheck(int arrayLen, int fromIndex, int toIndex {
 
     if (fromIndex > toIndex)
 
