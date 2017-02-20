@@ -8,4 +8,4 @@ Welcome to the culture-developpeur wiki!
 * [Valentin Giboulot](https://github.com/DTAFormation/culture-developpeur/wiki/Page-Valentin)
 * [Nicolas Amiot](https://github.com/DTAFormation/culture-developpeur/wiki/Nicolas)
 * [GUENVER Loïc](https://github.com/DTAFormation/culture-developpeur/wiki/GUENVER)
-* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/_new)
+* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Page-wiki-Cyrille)
