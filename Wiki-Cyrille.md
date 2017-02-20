@@ -8,5 +8,6 @@ public class Foxes{
   public static void HelloFoxes(){
     while (true)
       System.out.println("Hello Foxes !");
+  }
 }
 ```
