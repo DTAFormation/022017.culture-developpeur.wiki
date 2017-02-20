@@ -9,3 +9,4 @@ Welcome to the culture-developpeur wiki!
 * [Nicolas Amiot](https://github.com/DTAFormation/culture-developpeur/wiki/Nicolas)
 * [GUENVER Loïc](https://github.com/DTAFormation/culture-developpeur/wiki/GUENVER)
 * [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Page-wiki-Cyrille)
+* [MARZIN Julien](https://github.com/DTAFormation/culture-developpeur/wiki/julien-marzin)
