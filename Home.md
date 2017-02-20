@@ -9,7 +9,7 @@ Welcome to the culture-developpeur wiki!
 * [GUENVER Loïc](https://github.com/DTAFormation/culture-developpeur/wiki/GUENVER)
 * [David LE HARDY](https://github.com/DTAFormation/culture-developpeur/wiki/DavidLHY)
 * [MARZIN Julien](https://github.com/DTAFormation/culture-developpeur/wiki/julien-marzin)
-* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Page-wiki-Cyrille)
+* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Wiki-Cyrille)
 * [LAMBRONI Paola] (https://github.com/DTAFormation/culture-developpeur/wiki/Paola)
 * [Pierre-Luc BLAY](https://github.com/DTAFormation/culture-developpeur/wiki/Pierre-Luc)
 * [Lionel COLLIDOR](https://github.com/DTAFormation/culture-developpeur/wiki/Lionel)
