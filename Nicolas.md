@@ -5,5 +5,6 @@ C'est dur le lundi matin
 
 ```java
 public static void main(String[] args){
+  // Trop fatigué pour écrire du code
 }
 ```
