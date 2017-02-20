@@ -9,4 +9,4 @@ Welcome to the culture-developpeur wiki!
 * [GUENVER Loïc](https://github.com/DTAFormation/culture-developpeur/wiki/GUENVER)
 * [David Le Hardy](https://github.com/DavidLHY?tab=repositories)
 * [MARZIN Julien](https://github.com/DTAFormation/culture-developpeur/wiki/julien-marzin)
-* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Page-wiki-Cyrille)
+* [RENARD Cyrille](https://github.com/DTAFormation/culture-developpeur/wiki/Wiki-Cyrille)
